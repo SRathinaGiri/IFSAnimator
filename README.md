@@ -1,5 +1,11 @@
 # IFS Animator
 
+> **This project has moved.** It is replaced by a faster version written in Rust, with
+> many more shapes, nested objects and a light theme:
+> **[3DIFSAnimator](https://github.com/SRathinaGiri/3DIFSAnimator)**
+> ([download](https://github.com/SRathinaGiri/3DIFSAnimator/releases/latest)). It opens
+> projects made with this one. This repository is kept for reference and no longer changes.
+
 IFS Animator is a desktop application for building and animating iterative 3D forms with mono and stereo workflows. It is designed around a simple idea: start with a base shape, apply iterative transforms over time, preview the result quickly, and export stills, image sequences, or video.
 
 ## Highlights
